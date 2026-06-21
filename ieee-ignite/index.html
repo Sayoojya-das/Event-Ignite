@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEEE Ignite - Explore, Learn, Innovate</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-bolt"></i> IEEE Ignite
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About IEEE</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch-text">Ignite Your Potential</h1>
+            <p>Join us for the most anticipated tech festival hosted by <strong>IEEE SB LBSITW</strong>. Explore, Learn, and Innovate.</p>
+            <a href="#events" class="cta-btn">Explore Events</a>
+        </div>
+        <div class="hero-background">
+            <div class="gradient-sphere"></div>
+            <div class="gradient-sphere secondary"></div>
+            <!-- 3D Tech Rings -->
+            <div class="ring-container ring-1"><div class="ring"></div></div>
+            <div class="ring-container ring-2"><div class="ring"></div></div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About <span>IEEE</span></h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fa-solid fa-globe"></i>
+                    <h3>IEEE</h3>
+                    <p>The Institute of Electrical and Electronics Engineers is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fa-solid fa-users"></i>
+                    <h3>IEEE SB LBSITW</h3>
+                    <p>IEEE Student Branch at LBS Institute of Technology for Women (LBSITW) is proudly hosting Ignite. We are a vibrant community empowering aspiring female engineers and innovators.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fa-solid fa-rocket"></i>
+                    <h3>Objective</h3>
+                    <p>IEEE Ignite aims to spark curiosity and foster innovation through an immersive series of technical workshops, professional development sessions, and interactive challenges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="events-section">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Events</span></h2>
+            
+            <div class="search-container">
+                <i class="fa-solid fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search events by name or category...">
+            </div>
+
+            <div class="event-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="technical">Technical</button>
+                <button class="filter-btn" data-filter="professional">Professional</button>
+                <button class="filter-btn" data-filter="interactive">Interactive</button>
+            </div>
+
+            <div class="events-grid" id="eventsGrid">
+                <!-- Technical Events -->
+                <div class="event-card" data-category="technical">
+                    <div class="card-image bg-gradient-1">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge tech-badge">Technical</span>
+                        <h3>Web Development Workshop</h3>
+                        <p>Learn modern web development frameworks and build responsive websites from scratch.</p>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="technical">
+                    <div class="card-image bg-gradient-2">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge tech-badge">Technical</span>
+                        <h3>AI and Machine Learning</h3>
+                        <p>Dive deep into artificial intelligence and neural networks with hands-on projects.</p>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="technical">
+                    <div class="card-image bg-gradient-3">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge tech-badge">Technical</span>
+                        <h3>Coding Challenge</h3>
+                        <p>Test your algorithmic skills in this competitive programming showdown.</p>
+                    </div>
+                </div>
+
+                <!-- Professional Events -->
+                <div class="event-card" data-category="professional">
+                    <div class="card-image bg-gradient-4">
+                        <i class="fa-solid fa-file-signature"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge pro-badge">Professional</span>
+                        <h3>Resume Building</h3>
+                        <p>Craft a standout resume that highlights your skills and gets you noticed by recruiters.</p>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="professional">
+                    <div class="card-image bg-gradient-5">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge pro-badge">Professional</span>
+                        <h3>LinkedIn & Networking</h3>
+                        <p>Master the art of professional networking and optimize your LinkedIn presence.</p>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="professional">
+                    <div class="card-image bg-gradient-6">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge pro-badge">Professional</span>
+                        <h3>Career Guidance Talk</h3>
+                        <p>Insights from industry experts on navigating the tech career landscape.</p>
+                    </div>
+                </div>
+
+                <!-- Interactive Events -->
+                <div class="event-card" data-category="interactive">
+                    <div class="card-image bg-gradient-7">
+                        <i class="fa-solid fa-clipboard-question"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge int-badge">Interactive</span>
+                        <h3>Tech Quiz</h3>
+                        <p>Challenge your tech trivia knowledge against fellow peers in a fast-paced quiz.</p>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="interactive">
+                    <div class="card-image bg-gradient-8">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge int-badge">Interactive</span>
+                        <h3>Innovation Pitch</h3>
+                        <p>Pitch your startup ideas and innovative solutions to a panel of judges.</p>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="interactive">
+                    <div class="card-image bg-gradient-9">
+                        <i class="fa-solid fa-puzzle-piece"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-badge int-badge">Interactive</span>
+                        <h3>Problem Solving Challenge</h3>
+                        <p>Collaborate in teams to solve real-world engineering and design problems.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="noResults" class="no-results hidden">
+                <i class="fa-regular fa-face-frown-open"></i>
+                <p>No events found matching your search.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="timetable-section">
+        <div class="container">
+            <h2 class="section-title">Event <span>Schedule</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-time">09:00 AM</div>
+                    <div class="timeline-content">
+                        <h3>Registration & Welcome</h3>
+                        <p>Get your passes and welcome kit.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">10:00 AM</div>
+                    <div class="timeline-content">
+                        <h3>Keynote Address</h3>
+                        <p>Opening words by the IEEE Student Branch Chair.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">11:00 AM</div>
+                    <div class="timeline-content">
+                        <h3>Technical Workshops</h3>
+                        <p>Web Development & AI/ML Sessions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">01:00 PM</div>
+                    <div class="timeline-content">
+                        <h3>Lunch Break</h3>
+                        <p>Networking and refreshments.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">02:00 PM</div>
+                    <div class="timeline-content">
+                        <h3>Professional Development</h3>
+                        <p>Resume Building & Career Talks.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">04:00 PM</div>
+                    <div class="timeline-content">
+                        <h3>Interactive Challenges</h3>
+                        <p>Tech Quiz & Innovation Pitch.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">06:00 PM</div>
+                    <div class="timeline-content">
+                        <h3>Closing Ceremony</h3>
+                        <p>Award distribution and closing remarks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">Who can attend IEEE Ignite? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>IEEE Ignite is open to all engineering students, tech enthusiasts, and professionals who are eager to learn and innovate, regardless of their college or background.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is there any registration fee? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Registration fees vary depending on the specific events or workshops you choose to attend. Please check the individual event registration pages for detailed pricing.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Will participants receive certificates? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes! All registered participants who successfully complete the workshops and challenges will receive official participation or achievement certificates from IEEE SB LBSITW.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How do I register for events? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Registration links will be provided on this website soon. You can click on the event cards to find the respective registration portals once they are active.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Modal -->
+    <div id="eventModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header" id="modalHeader">
+                <i id="modalIcon" class="fa-solid fa-star"></i>
+            </div>
+            <div class="modal-body">
+                <span class="category-badge" id="modalBadge">Category</span>
+                <h2 id="modalTitle">Event Title</h2>
+                <div class="modal-meta">
+                    <span class="meta-item"><i class="fa-regular fa-clock"></i> <span id="modalTime">TBA</span></span>
+                    <span class="meta-item"><i class="fa-solid fa-location-dot"></i> <span id="modalVenue">Main Campus</span></span>
+                </div>
+                <div class="modal-description" id="modalDesc">
+                    Detailed description goes here...
+                </div>
+                <a href="#" class="cta-btn modal-btn">Register Now</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-bolt"></i> IEEE Ignite
+            </div>
+            <p>Empowering the next generation of innovators.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 IEEE Student Branch. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
